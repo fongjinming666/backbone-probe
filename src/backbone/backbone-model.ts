@@ -149,6 +149,7 @@ export interface BackboneGraph {
 
 const CITY_MATCHERS: ReadonlyArray<{ country?: string; pattern: RegExp; geo: GeoLocation }> = [
   // North America — US & Canada
+  { country: 'US', pattern: /\brdu\b|\braleigh\b|north\s+carolina|罗利|北卡/i, geo: { code: 'RDU', city: 'Raleigh', cityZh: '罗利', country: 'US', coords: [-78.63889, 35.77194] } },
   { country: 'US', pattern: /delaware|newark|\bewr\b|virginia|ashburn|\biad\b|特拉华|美东/i, geo: { code: 'EWR', city: 'Newark, US', cityZh: '美东', country: 'US', coords: [-75.75, 39.68] } },
   { country: 'US', pattern: /纽约|new\s*york|manhattan|buffalo|\bnyc\b|\bjfk\b/i, geo: { code: 'NYC', city: 'New York', cityZh: '纽约', country: 'US', coords: [-74.01, 40.71] } },
   { country: 'US', pattern: /波士顿|boston|\bbos\b/i, geo: { code: 'BOS', city: 'Boston', cityZh: '波士顿', country: 'US', coords: [-71.06, 42.36] } },
