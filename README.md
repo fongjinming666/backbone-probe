@@ -115,3 +115,5 @@ npm run build
 - 扩展 `worker/index.ts` 中同源 `GET /api/visitor` 的 Cloudflare 边缘遥测字段及 `/api/theme-config` 的可选 `PROBE_ADMIN_URL` 直达后台支持。
 - 新增通用服务器资源分类（`src/server-categories.ts`）与动态转发链展示补齐（`src/forward-enrich.ts`），无任何硬编码私有节点。
 - 保留原项目所有许可校验机制、版权声明与 [MSAL-1.0 开源协议](LICENSE)。
+
+<!-- Trigger Cloudflare deployment -->
